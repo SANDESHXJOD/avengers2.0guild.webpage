@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avengers 2.0 Guild</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Roboto&display=swap" rel="stylesheet">
+<style>
+  /* Basic Reset */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: 'Roboto', sans-serif; background: #0b0c10; color: #fff; overflow-x: hidden; }
+
+  /* Scroll animation sections */
+  section { min-height: 100vh; display:flex; align-items:center; justify-content:center; flex-direction:column; padding:50px; transition: all 1s ease; }
+
+  /* Header */
+  .header { text-align:center; animation: fadeIn 2s ease forwards; }
+  .header h1 { font-family: 'Orbitron', sans-serif; font-size:3em; color:#ff3c00; text-shadow:0 0 10px #ff3c00; animation: glow 2s infinite alternate; }
+  .header p { margin-top:10px; font-size:1.2em; color:#ccc; }
+
+  /* Guild Card */
+  .guild-card { background: #1f2833; padding: 30px; border-radius: 20px; box-shadow: 0 0 30px #45a29e; animation: slideUp 1.5s ease forwards; text-align:center; max-width:600px; }
+  .guild-card h2 { color:#66fcf1; font-size:2em; margin-bottom:10px; }
+  .guild-card p { font-size:1.1em; line-height:1.5em; }
+
+  /* Button */
+  .join-btn { margin-top:20px; padding:15px 30px; font-size:1.2em; border:none; border-radius:50px; background: linear-gradient(90deg, #ff3c00, #f1c40f); color:#000; cursor:pointer; box-shadow:0 0 20px #ff3c00; transition:0.3s; }
+  .join-btn:hover { transform: scale(1.1); box-shadow:0 0 40px #f1c40f; }
+
+  /* Logo Styling for Sharpness and Position */
+  .logo { 
+    position:absolute; 
+    top:30px; 
+    left:30px; 
+    width:100px; 
+    height:auto; 
+    animation: fadeIn 2s ease forwards; 
+    image-rendering: optimizeSpeed;
+    image-rendering: -moz-crisp-edges;
+    image-rendering: -o-crisp-edges;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+    -ms-interpolation-mode: nearest-neighbor;
+}
+
+  /* Animations */
+  @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+  @keyframes slideUp { from {transform:translateY(50px); opacity:0;} to {transform:translateY(0); opacity:1;} }
+  @keyframes glow { from {text-shadow:0 0 10px #ff3c00;} to {text-shadow:0 0 30px #ff3c00;} }
+</style>
+</head>
+<body>
+
+<img src="garena-logo-red.png" class="logo" alt="Garena Logo">
+
+<section class="header">
+  <h1>Avengers 2.0</h1>
+  <p>Guild ID: 3086992736</p>
+</section>
+
+<section>
+  <div class="guild-card">
+    <h2>Welcome to Avengers 2.0</h2>
+    <p>We are the ultimate Free Fire guild. Dedicated, skilled, and unstoppable. Join us to experience the power of teamwork and strategy!</p>
+    <p>For more info, visit: <a href="https://ffsupport.garena.com/hc/en-us/articles/4412928332186-Guilds-FAQ" target="_blank" style="color:#45a29e;">Guilds FAQ</a></p>
+    <button class="join-btn">Join Our Guild</button>
+  </div>
+</section>
+
+<section>
+  <div class="guild-card">
+    <h2>Our Achievements</h2>
+    <p>Ranked top in several tournaments. Legendary gameplay and top-notch coordination.</p>
+  </div>
+</section>
+
+<section>
+  <div class="guild-card">
+    <h2>Contact</h2>
+    <p>Follow our guild updates and connect with us for events, battles, and more.</p>
+  </div>
+</section>
+
+</body>
+</html>
